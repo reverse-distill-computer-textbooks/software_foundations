@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Preface",
+    "file": "chapters/plf-01-preface.md"
+  },
+  {
+    "title": "Program Equivalence",
+    "file": "chapters/plf-02-equiv.md"
+  },
+  {
+    "title": "Hoare Logic, Part I",
+    "file": "chapters/plf-03-hoare.md"
+  },
+  {
+    "title": "Hoare Logic, Part II",
+    "file": "chapters/plf-04-hoare2.md"
+  },
+  {
+    "title": "Hoare Logic as a Logic",
+    "file": "chapters/plf-05-hoareaslogic.md"
+  },
+  {
+    "title": "Small-step Operational Semantics",
+    "file": "chapters/plf-06-smallstep.md"
+  },
+  {
+    "title": "Type Systems",
+    "file": "chapters/plf-07-types.md"
+  },
+  {
+    "title": "Simply Typed Lambda Calculus",
+    "file": "chapters/plf-08-stlc.md"
+  },
+  {
+    "title": "Properties of STLC",
+    "file": "chapters/plf-09-stlcprop.md"
+  },
+  {
+    "title": "Extensions to STLC",
+    "file": "chapters/plf-10-morestlc.md"
+  },
+  {
+    "title": "Subtyping",
+    "file": "chapters/plf-11-sub.md"
+  },
+  {
+    "title": "A Typechecker for STLC",
+    "file": "chapters/plf-12-typechecking.md"
+  },
+  {
+    "title": "Adding Records to STLC",
+    "file": "chapters/plf-13-records.md"
+  },
+  {
+    "title": "Typing Mutable References",
+    "file": "chapters/plf-14-references.md"
+  },
+  {
+    "title": "Subtyping with Records",
+    "file": "chapters/plf-15-recordsub.md"
+  },
+  {
+    "title": "Normalization of STLC",
+    "file": "chapters/plf-16-norm.md"
+  },
+  {
+    "title": "Partial Evaluation",
+    "file": "chapters/plf-17-pe.md"
+  },
+  {
+    "title": "Postscript",
+    "file": "chapters/plf-18-postscript.md"
+  },
+  {
+    "title": "Bibliography and reading paths",
+    "file": "chapters/plf-19-bib.md"
+  },
+  {
+    "title": "General-Purpose Tactics",
+    "file": "chapters/plf-20-libtactics.md"
+  },
+  {
+    "title": "Using the Rocq Tactic Library",
+    "file": "chapters/plf-21-usetactics.md"
+  },
+  {
+    "title": "Proof Automation",
+    "file": "chapters/plf-22-useauto.md"
+  }
+]

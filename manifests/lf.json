@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Preface",
+    "file": "chapters/lf-preface.md"
+  },
+  {
+    "title": "Functional Programming in Rocq",
+    "file": "chapters/lf-basics.md"
+  },
+  {
+    "title": "Proof by Induction",
+    "file": "chapters/lf-induction.md"
+  },
+  {
+    "title": "Working with Structured Data",
+    "file": "chapters/lf-lists.md"
+  },
+  {
+    "title": "Polymorphism and Higher-Order Functions",
+    "file": "chapters/lf-poly.md"
+  },
+  {
+    "title": "More Basic Tactics",
+    "file": "chapters/lf-tactics.md"
+  },
+  {
+    "title": "Logic in Rocq",
+    "file": "chapters/lf-logic.md"
+  },
+  {
+    "title": "Inductively Defined Propositions",
+    "file": "chapters/lf-indprop.md"
+  },
+  {
+    "title": "Total and Partial Maps",
+    "file": "chapters/lf-maps.md"
+  },
+  {
+    "title": "The Curry–Howard Correspondence",
+    "file": "chapters/lf-proofobjects.md"
+  },
+  {
+    "title": "Induction Principles",
+    "file": "chapters/lf-indprinciples.md"
+  },
+  {
+    "title": "A Formal Development of the Curry–Howard Correspondence",
+    "file": "chapters/lf-curryhoward.md"
+  },
+  {
+    "title": "Properties of Relations",
+    "file": "chapters/lf-rel.md"
+  },
+  {
+    "title": "Simple Imperative Programs",
+    "file": "chapters/lf-imp.md"
+  },
+  {
+    "title": "Lexing and Parsing in Rocq",
+    "file": "chapters/lf-impparser.md"
+  },
+  {
+    "title": "An Evaluation Function for Imp",
+    "file": "chapters/lf-impcevalfun.md"
+  },
+  {
+    "title": "Extracting OCaml from Rocq",
+    "file": "chapters/lf-extraction.md"
+  },
+  {
+    "title": "More Automation",
+    "file": "chapters/lf-auto.md"
+  },
+  {
+    "title": "A Streamlined Treatment of Automation",
+    "file": "chapters/lf-altauto.md"
+  },
+  {
+    "title": "Postscript",
+    "file": "chapters/lf-postscript.md"
+  },
+  {
+    "title": "Bibliography",
+    "file": "chapters/lf-bib.md"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "title": "Preface",
+    "file": "chapters/lf-preface.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Functional Programming in Rocq",
+    "file": "chapters/lf-basics.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Proof by Induction",
+    "file": "chapters/lf-induction.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Working with Structured Data",
+    "file": "chapters/lf-lists.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Polymorphism and Higher-Order Functions",
+    "file": "chapters/lf-poly.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "More Basic Tactics",
+    "file": "chapters/lf-tactics.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Logic in Rocq",
+    "file": "chapters/lf-logic.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Inductively Defined Propositions",
+    "file": "chapters/lf-indprop.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Total and Partial Maps",
+    "file": "chapters/lf-maps.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "The Curry–Howard Correspondence",
+    "file": "chapters/lf-proofobjects.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Induction Principles",
+    "file": "chapters/lf-indprinciples.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "A Formal Development of the Curry–Howard Correspondence",
+    "file": "chapters/lf-curryhoward.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Properties of Relations",
+    "file": "chapters/lf-rel.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Simple Imperative Programs",
+    "file": "chapters/lf-imp.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Lexing and Parsing in Rocq",
+    "file": "chapters/lf-impparser.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "An Evaluation Function for Imp",
+    "file": "chapters/lf-impcevalfun.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Extracting OCaml from Rocq",
+    "file": "chapters/lf-extraction.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "More Automation",
+    "file": "chapters/lf-auto.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "A Streamlined Treatment of Automation",
+    "file": "chapters/lf-altauto.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Postscript",
+    "file": "chapters/lf-postscript.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Bibliography",
+    "file": "chapters/lf-bib.md",
+    "part": "Logical Foundations"
+  },
+  {
+    "title": "Preface",
+    "file": "chapters/plf-01-preface.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Program Equivalence",
+    "file": "chapters/plf-02-equiv.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Hoare Logic, Part I",
+    "file": "chapters/plf-03-hoare.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Hoare Logic, Part II",
+    "file": "chapters/plf-04-hoare2.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Hoare Logic as a Logic",
+    "file": "chapters/plf-05-hoareaslogic.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Small-step Operational Semantics",
+    "file": "chapters/plf-06-smallstep.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Type Systems",
+    "file": "chapters/plf-07-types.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Simply Typed Lambda Calculus",
+    "file": "chapters/plf-08-stlc.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Properties of STLC",
+    "file": "chapters/plf-09-stlcprop.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Extensions to STLC",
+    "file": "chapters/plf-10-morestlc.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Subtyping",
+    "file": "chapters/plf-11-sub.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "A Typechecker for STLC",
+    "file": "chapters/plf-12-typechecking.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Adding Records to STLC",
+    "file": "chapters/plf-13-records.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Typing Mutable References",
+    "file": "chapters/plf-14-references.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Subtyping with Records",
+    "file": "chapters/plf-15-recordsub.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Normalization of STLC",
+    "file": "chapters/plf-16-norm.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Partial Evaluation",
+    "file": "chapters/plf-17-pe.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Postscript",
+    "file": "chapters/plf-18-postscript.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Bibliography and reading paths",
+    "file": "chapters/plf-19-bib.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "General-Purpose Tactics",
+    "file": "chapters/plf-20-libtactics.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Using the Rocq Tactic Library",
+    "file": "chapters/plf-21-usetactics.md",
+    "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Proof Automation",
+    "file": "chapters/plf-22-useauto.md",
+    "part": "Programming Language Foundations"
+  }
+]
