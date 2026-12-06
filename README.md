@@ -8,6 +8,7 @@ Independent companion to the [official Software Foundations series](https://soft
 - [QuickChick laboratory](labs/qc/README.md).
 - [Verifiable C laboratory](labs/vc/README.md).
 - [Separation Logic Foundations laboratory](labs/slf/README.md).
+- [Security Foundations laboratory](labs/sec/README.md).
 - Serve the root with `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/) for search and navigation.
 
 ## Volume coverage
@@ -20,9 +21,9 @@ Independent companion to the [official Software Foundations series](https://soft
 | QuickChick | Included (v2.1) |
 | Verifiable C | Included (v2.1) |
 | Separation Logic Foundations | Included (v3.1) |
-| Security Foundations | Not yet included |
+| Security Foundations | Included (v1.2) |
 
-Rocq proofs apply to the formal model, not the separate Python/Rust implementations. The Verifiable C toy proof does not certify a C binary with VST or CompCert.
+Rocq proofs apply to the formal model, not the separate Python/Rust implementations. The Verifiable C toy proof does not certify a C binary with VST or CompCert. Security Foundations covers models and mitigations without exploit reproduction or operational attack details.
 
 ## Contents
 
@@ -156,5 +157,14 @@ Rocq proofs apply to the formal model, not the separate Python/Rust implementati
 - [Appendix: program variables](chapters/slf-19-libsepvar.md)
 - [Appendix: simplifying entailments](chapters/slf-20-libsepsimpl.md)
 - [Appendix: minimal soundness construction](chapters/slf-21-libsepminimal.md)
+
+### Security Foundations
+
+- [Preface](chapters/sec-preface.md)
+- [Defining Secrecy and Secure Multi-Execution](chapters/sec-noninterference.md)
+- [Information-Flow-Control Type Systems](chapters/sec-staticifc.md)
+- [Cryptographic Constant-Time and Speculative Constant-Time](chapters/sec-specct.md)
+- [Postscript](chapters/sec-postscript.md)
+- [Bibliography](chapters/sec-bib.md)
 
 The [MIT license](LICENSE) applies to this repository’s original material only.

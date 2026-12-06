@@ -558,5 +558,35 @@
     "title": "Appendix: minimal soundness construction",
     "file": "chapters/slf-21-libsepminimal.md",
     "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Preface",
+    "file": "chapters/sec-preface.md",
+    "part": "Security Foundations"
+  },
+  {
+    "title": "Defining Secrecy and Secure Multi-Execution",
+    "file": "chapters/sec-noninterference.md",
+    "part": "Security Foundations"
+  },
+  {
+    "title": "Information-Flow-Control Type Systems",
+    "file": "chapters/sec-staticifc.md",
+    "part": "Security Foundations"
+  },
+  {
+    "title": "Cryptographic Constant-Time and Speculative Constant-Time",
+    "file": "chapters/sec-specct.md",
+    "part": "Security Foundations"
+  },
+  {
+    "title": "Postscript",
+    "file": "chapters/sec-postscript.md",
+    "part": "Security Foundations"
+  },
+  {
+    "title": "Bibliography",
+    "file": "chapters/sec-bib.md",
+    "part": "Security Foundations"
   }
 ]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Preface",
+    "file": "chapters/sec-preface.md"
+  },
+  {
+    "title": "Defining Secrecy and Secure Multi-Execution",
+    "file": "chapters/sec-noninterference.md"
+  },
+  {
+    "title": "Information-Flow-Control Type Systems",
+    "file": "chapters/sec-staticifc.md"
+  },
+  {
+    "title": "Cryptographic Constant-Time and Speculative Constant-Time",
+    "file": "chapters/sec-specct.md"
+  },
+  {
+    "title": "Postscript",
+    "file": "chapters/sec-postscript.md"
+  },
+  {
+    "title": "Bibliography",
+    "file": "chapters/sec-bib.md"
+  }
+]
