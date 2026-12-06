@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Preface: testing inside Rocq",
+    "file": "chapters/qc-01-preface.md"
+  },
+  {
+    "title": "Introduction: from properties to counterexamples",
+    "file": "chapters/qc-02-introduction.md"
+  },
+  {
+    "title": "Typeclasses for test infrastructure",
+    "file": "chapters/qc-03-typeclasses.md"
+  },
+  {
+    "title": "Core QuickChick: generation and shrinking",
+    "file": "chapters/qc-04-qc.md"
+  },
+  {
+    "title": "Case study: a typed imperative language",
+    "file": "chapters/qc-05-timp.md"
+  },
+  {
+    "title": "The QuickChick command-line workflow",
+    "file": "chapters/qc-06-quickchicktool.md"
+  },
+  {
+    "title": "QuickChick reference: interfaces and contracts",
+    "file": "chapters/qc-07-quickchickinterface.md"
+  },
+  {
+    "title": "Postscript: use testing and proving in sequence",
+    "file": "chapters/qc-08-postscript.md"
+  },
+  {
+    "title": "Bibliography: reading bridges",
+    "file": "chapters/qc-09-bib.md"
+  }
+]

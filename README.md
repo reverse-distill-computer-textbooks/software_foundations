@@ -1,12 +1,26 @@
 # Software Foundations: Study Notes
 
-Independent companion to the [official Software Foundations series](https://softwarefoundations.cis.upenn.edu/). This is a work in progress: the current launch covers the two volumes listed below, not the complete seven-volume series.
+Independent companion to the [official Software Foundations series](https://softwarefoundations.cis.upenn.edu/). This repository is in progress and currently includes the volumes indicated below.
 
-- [Logical Foundations models and proof](labs/lf/README.md).
-- [Programming Language Foundations models and proof](labs/plf/README.md).
-- Serve the repository with `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/) for full-text search and chapter navigation.
+- [Logical Foundations laboratory](labs/lf/README.md).
+- [Programming Language Foundations laboratory](labs/plf/README.md).
+- [Verified Functional Algorithms laboratory](labs/vfa/README.md).
+- [QuickChick laboratory](labs/qc/README.md).
+- Serve the repository with `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/) for search and navigation.
 
-Start by predicting a result from the model assumptions. Then run both implementations and compare against the expected result. A bounded executable check is not a general proof.
+## Volume coverage
+
+| Volume | Guide status |
+| --- | --- |
+| Logical Foundations | Included (v7.1) |
+| Programming Language Foundations | Included (v7.1) |
+| Verified Functional Algorithms | Included (v2.1) |
+| QuickChick | Included (v2.1) |
+| Verifiable C | Not yet included |
+| Separation Logic Foundations | Not yet included |
+| Security Foundations | Not yet included |
+
+Rocq proofs apply to the stated formal model, not to the separate Python or Rust programs. Follow each lab’s instructions for proof, test, and dependency boundaries.
 
 ## Contents
 
@@ -60,18 +74,36 @@ Start by predicting a result from the model assumptions. Then run both implement
 - [Using the Rocq Tactic Library](chapters/plf-21-usetactics.md)
 - [Proof Automation](chapters/plf-22-useauto.md)
 
-The [MIT license](LICENSE) applies to this repository’s original notes and examples only. Original textbook materials retain their own terms.
+### Verified Functional Algorithms
 
-## Volume coverage
+- [Preface](chapters/vfa-preface.md)
+- [Basic Techniques for Comparisons and Permutations](chapters/vfa-perm.md)
+- [Insertion Sort](chapters/vfa-sort.md)
+- [Insertion Sort Verified With Multisets](chapters/vfa-multiset.md)
+- [Insertion Sort With Bags](chapters/vfa-bagperm.md)
+- [Selection Sort](chapters/vfa-selection.md)
+- [Merge Sort, With Specification and Proof of Correctness](chapters/vfa-merge.md)
+- [Total and Partial Maps](chapters/vfa-maps.md)
+- [Binary Search Trees](chapters/vfa-searchtree.md)
+- [Abstract Data Types](chapters/vfa-adt.md)
+- [Running Coq Programs in OCaml](chapters/vfa-extract.md)
+- [Red-Black Trees](chapters/vfa-redblack.md)
+- [Number Representations and Efficient Lookup Tables](chapters/vfa-trie.md)
+- [Priority Queues](chapters/vfa-priqueue.md)
+- [Binomial Queues](chapters/vfa-binom.md)
+- [Programming with Decision Procedures](chapters/vfa-decide.md)
+- [Graph Coloring](chapters/vfa-color.md)
 
-| Volume | Guide status |
-| --- | --- |
-| 1. Logical Foundations (v7.1) | Included |
-| 2. Programming Language Foundations (v7.1) | Included |
-| 3. Verified Functional Algorithms | Not yet included |
-| 4. QuickChick | Not yet included |
-| 5. Verifiable C | Not yet included |
-| 6. Separation Logic Foundations | Not yet included |
-| 7. Security Foundations | Not yet included |
+### QuickChick
 
-Rocq compiles the claims in the provided proof files. It does not certify the separately implemented Python and Rust programs. The companion suites were run with Rocq 9.2 and a stable Rust toolchain.
+- [Preface: testing inside Rocq](chapters/qc-01-preface.md)
+- [Introduction: from properties to counterexamples](chapters/qc-02-introduction.md)
+- [Typeclasses for test infrastructure](chapters/qc-03-typeclasses.md)
+- [Core QuickChick: generation and shrinking](chapters/qc-04-qc.md)
+- [Case study: a typed imperative language](chapters/qc-05-timp.md)
+- [The QuickChick command-line workflow](chapters/qc-06-quickchicktool.md)
+- [QuickChick reference: interfaces and contracts](chapters/qc-07-quickchickinterface.md)
+- [Postscript: use testing and proving in sequence](chapters/qc-08-postscript.md)
+- [Bibliography: reading bridges](chapters/qc-09-bib.md)
+
+The [MIT license](LICENSE) applies to this repository’s original material only.

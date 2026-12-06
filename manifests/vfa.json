@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Preface",
+    "file": "chapters/vfa-preface.md"
+  },
+  {
+    "title": "Basic Techniques for Comparisons and Permutations",
+    "file": "chapters/vfa-perm.md"
+  },
+  {
+    "title": "Insertion Sort",
+    "file": "chapters/vfa-sort.md"
+  },
+  {
+    "title": "Insertion Sort Verified With Multisets",
+    "file": "chapters/vfa-multiset.md"
+  },
+  {
+    "title": "Insertion Sort With Bags",
+    "file": "chapters/vfa-bagperm.md"
+  },
+  {
+    "title": "Selection Sort",
+    "file": "chapters/vfa-selection.md"
+  },
+  {
+    "title": "Merge Sort, With Specification and Proof of Correctness",
+    "file": "chapters/vfa-merge.md"
+  },
+  {
+    "title": "Total and Partial Maps",
+    "file": "chapters/vfa-maps.md"
+  },
+  {
+    "title": "Binary Search Trees",
+    "file": "chapters/vfa-searchtree.md"
+  },
+  {
+    "title": "Abstract Data Types",
+    "file": "chapters/vfa-adt.md"
+  },
+  {
+    "title": "Running Coq Programs in OCaml",
+    "file": "chapters/vfa-extract.md"
+  },
+  {
+    "title": "Red-Black Trees",
+    "file": "chapters/vfa-redblack.md"
+  },
+  {
+    "title": "Number Representations and Efficient Lookup Tables",
+    "file": "chapters/vfa-trie.md"
+  },
+  {
+    "title": "Priority Queues",
+    "file": "chapters/vfa-priqueue.md"
+  },
+  {
+    "title": "Binomial Queues",
+    "file": "chapters/vfa-binom.md"
+  },
+  {
+    "title": "Programming with Decision Procedures",
+    "file": "chapters/vfa-decide.md"
+  },
+  {
+    "title": "Graph Coloring",
+    "file": "chapters/vfa-color.md"
+  }
+]

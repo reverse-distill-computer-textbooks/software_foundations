@@ -213,5 +213,135 @@
     "title": "Proof Automation",
     "file": "chapters/plf-22-useauto.md",
     "part": "Programming Language Foundations"
+  },
+  {
+    "title": "Preface",
+    "file": "chapters/vfa-preface.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Basic Techniques for Comparisons and Permutations",
+    "file": "chapters/vfa-perm.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Insertion Sort",
+    "file": "chapters/vfa-sort.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Insertion Sort Verified With Multisets",
+    "file": "chapters/vfa-multiset.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Insertion Sort With Bags",
+    "file": "chapters/vfa-bagperm.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Selection Sort",
+    "file": "chapters/vfa-selection.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Merge Sort, With Specification and Proof of Correctness",
+    "file": "chapters/vfa-merge.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Total and Partial Maps",
+    "file": "chapters/vfa-maps.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Binary Search Trees",
+    "file": "chapters/vfa-searchtree.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Abstract Data Types",
+    "file": "chapters/vfa-adt.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Running Coq Programs in OCaml",
+    "file": "chapters/vfa-extract.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Red-Black Trees",
+    "file": "chapters/vfa-redblack.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Number Representations and Efficient Lookup Tables",
+    "file": "chapters/vfa-trie.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Priority Queues",
+    "file": "chapters/vfa-priqueue.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Binomial Queues",
+    "file": "chapters/vfa-binom.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Programming with Decision Procedures",
+    "file": "chapters/vfa-decide.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Graph Coloring",
+    "file": "chapters/vfa-color.md",
+    "part": "Verified Functional Algorithms"
+  },
+  {
+    "title": "Preface: testing inside Rocq",
+    "file": "chapters/qc-01-preface.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "Introduction: from properties to counterexamples",
+    "file": "chapters/qc-02-introduction.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "Typeclasses for test infrastructure",
+    "file": "chapters/qc-03-typeclasses.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "Core QuickChick: generation and shrinking",
+    "file": "chapters/qc-04-qc.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "Case study: a typed imperative language",
+    "file": "chapters/qc-05-timp.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "The QuickChick command-line workflow",
+    "file": "chapters/qc-06-quickchicktool.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "QuickChick reference: interfaces and contracts",
+    "file": "chapters/qc-07-quickchickinterface.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "Postscript: use testing and proving in sequence",
+    "file": "chapters/qc-08-postscript.md",
+    "part": "QuickChick"
+  },
+  {
+    "title": "Bibliography: reading bridges",
+    "file": "chapters/qc-09-bib.md",
+    "part": "QuickChick"
   }
 ]
