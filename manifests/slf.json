@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Introduction to the Course",
+    "file": "chapters/slf-01-preface.md"
+  },
+  {
+    "title": "Basic Proofs in Separation Logic",
+    "file": "chapters/slf-02-basic.md"
+  },
+  {
+    "title": "Representation Predicates",
+    "file": "chapters/slf-03-repr.md"
+  },
+  {
+    "title": "Heap Predicates",
+    "file": "chapters/slf-04-hprop.md"
+  },
+  {
+    "title": "Heap Entailment",
+    "file": "chapters/slf-05-himpl.md"
+  },
+  {
+    "title": "Structural Reasoning Rules",
+    "file": "chapters/slf-06-triples.md"
+  },
+  {
+    "title": "Reasoning Rules for Term Constructs",
+    "file": "chapters/slf-07-rules.md"
+  },
+  {
+    "title": "The Magic Wand and Other Operators",
+    "file": "chapters/slf-08-wand.md"
+  },
+  {
+    "title": "Semantics of Weakest Preconditions",
+    "file": "chapters/slf-09-wpsem.md"
+  },
+  {
+    "title": "Weakest Precondition Generator",
+    "file": "chapters/slf-10-wpgen.md"
+  },
+  {
+    "title": "Soundness of the WP Generator",
+    "file": "chapters/slf-11-wpsound.md"
+  },
+  {
+    "title": "Affine Separation Logic",
+    "file": "chapters/slf-12-affine.md"
+  },
+  {
+    "title": "Reasoning about Arrays",
+    "file": "chapters/slf-13-arrays.md"
+  },
+  {
+    "title": "Reasoning about Records",
+    "file": "chapters/slf-14-records.md"
+  },
+  {
+    "title": "Conclusion and Perspectives",
+    "file": "chapters/slf-15-postscript.md"
+  },
+  {
+    "title": "Bibliography and reading paths",
+    "file": "chapters/slf-16-bib.md"
+  },
+  {
+    "title": "Appendix: the full construction",
+    "file": "chapters/slf-17-libsepreference.md"
+  },
+  {
+    "title": "Appendix: finite maps",
+    "file": "chapters/slf-18-libsepfmap.md"
+  },
+  {
+    "title": "Appendix: program variables",
+    "file": "chapters/slf-19-libsepvar.md"
+  },
+  {
+    "title": "Appendix: simplifying entailments",
+    "file": "chapters/slf-20-libsepsimpl.md"
+  },
+  {
+    "title": "Appendix: minimal soundness construction",
+    "file": "chapters/slf-21-libsepminimal.md"
+  }
+]

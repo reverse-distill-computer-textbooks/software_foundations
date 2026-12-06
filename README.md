@@ -1,12 +1,14 @@
 # Software Foundations: Study Notes
 
-Independent companion to the [official Software Foundations series](https://softwarefoundations.cis.upenn.edu/). This repository is in progress and currently includes the volumes indicated below.
+Independent companion to the [official Software Foundations series](https://softwarefoundations.cis.upenn.edu/). The volumes currently included are listed below.
 
 - [Logical Foundations laboratory](labs/lf/README.md).
 - [Programming Language Foundations laboratory](labs/plf/README.md).
 - [Verified Functional Algorithms laboratory](labs/vfa/README.md).
 - [QuickChick laboratory](labs/qc/README.md).
-- Serve the repository with `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/) for search and navigation.
+- [Verifiable C laboratory](labs/vc/README.md).
+- [Separation Logic Foundations laboratory](labs/slf/README.md).
+- Serve the root with `python3 -m http.server 8000` and open [localhost:8000](http://localhost:8000/) for search and navigation.
 
 ## Volume coverage
 
@@ -16,11 +18,11 @@ Independent companion to the [official Software Foundations series](https://soft
 | Programming Language Foundations | Included (v7.1) |
 | Verified Functional Algorithms | Included (v2.1) |
 | QuickChick | Included (v2.1) |
-| Verifiable C | Not yet included |
-| Separation Logic Foundations | Not yet included |
+| Verifiable C | Included (v2.1) |
+| Separation Logic Foundations | Included (v3.1) |
 | Security Foundations | Not yet included |
 
-Rocq proofs apply to the stated formal model, not to the separate Python or Rust programs. Follow each lab’s instructions for proof, test, and dependency boundaries.
+Rocq proofs apply to the formal model, not the separate Python/Rust implementations. The Verifiable C toy proof does not certify a C binary with VST or CompCert.
 
 ## Contents
 
@@ -105,5 +107,54 @@ Rocq proofs apply to the stated formal model, not to the separate Python or Rust
 - [QuickChick reference: interfaces and contracts](chapters/qc-07-quickchickinterface.md)
 - [Postscript: use testing and proving in sequence](chapters/qc-08-postscript.md)
 - [Bibliography: reading bridges](chapters/qc-09-bib.md)
+
+### Verifiable C
+
+- [Preface](chapters/vc-preface.md)
+- [Introduction to Verifiable C](chapters/vc-verif-sumarray.md)
+- [Linked Lists in Verifiable C](chapters/vc-verif-reverse.md)
+- [Stack ADT Implemented by Linked Lists](chapters/vc-verif-stack.md)
+- [A Client of the Stack Functions](chapters/vc-verif-triang.md)
+- [List Segments](chapters/vc-verif-append1.md)
+- [Magic Wand and Partial Data Structures](chapters/vc-verif-append2.md)
+- [String Functions](chapters/vc-verif-strlib.md)
+- [Functional Model of Hash Tables](chapters/vc-hashfun.md)
+- [Correctness Proof of hash.c](chapters/vc-verif-hash.md)
+- [Introduction to Verified Software Units](chapters/vc-vsu-intro.md)
+- [VSU Specification of the Stack Module](chapters/vc-spec-stack.md)
+- [VSU Specification of the Triang Module](chapters/vc-spec-triang.md)
+- [Specification of External malloc, free, exit Functions](chapters/vc-spec-stdlib.md)
+- [VSU Verification of the Stack Module](chapters/vc-vsu-stack.md)
+- [VSU Verification of the Triang Module](chapters/vc-vsu-triang.md)
+- [Axiomatization of malloc/free/exit](chapters/vc-vsu-stdlib.md)
+- [Linking the Verified Units with Main](chapters/vc-vsu-main.md)
+- [Malloc/free/exit Programmed in C](chapters/vc-vsu-stdlib2.md)
+- [Linking with the Implemented Allocator](chapters/vc-vsu-main2.md)
+- [Postscript and Bibliography](chapters/vc-postscript.md)
+- [Bibliography](chapters/vc-bib.md)
+
+### Separation Logic Foundations
+
+- [Introduction to the Course](chapters/slf-01-preface.md)
+- [Basic Proofs in Separation Logic](chapters/slf-02-basic.md)
+- [Representation Predicates](chapters/slf-03-repr.md)
+- [Heap Predicates](chapters/slf-04-hprop.md)
+- [Heap Entailment](chapters/slf-05-himpl.md)
+- [Structural Reasoning Rules](chapters/slf-06-triples.md)
+- [Reasoning Rules for Term Constructs](chapters/slf-07-rules.md)
+- [The Magic Wand and Other Operators](chapters/slf-08-wand.md)
+- [Semantics of Weakest Preconditions](chapters/slf-09-wpsem.md)
+- [Weakest Precondition Generator](chapters/slf-10-wpgen.md)
+- [Soundness of the WP Generator](chapters/slf-11-wpsound.md)
+- [Affine Separation Logic](chapters/slf-12-affine.md)
+- [Reasoning about Arrays](chapters/slf-13-arrays.md)
+- [Reasoning about Records](chapters/slf-14-records.md)
+- [Conclusion and Perspectives](chapters/slf-15-postscript.md)
+- [Bibliography and reading paths](chapters/slf-16-bib.md)
+- [Appendix: the full construction](chapters/slf-17-libsepreference.md)
+- [Appendix: finite maps](chapters/slf-18-libsepfmap.md)
+- [Appendix: program variables](chapters/slf-19-libsepvar.md)
+- [Appendix: simplifying entailments](chapters/slf-20-libsepsimpl.md)
+- [Appendix: minimal soundness construction](chapters/slf-21-libsepminimal.md)
 
 The [MIT license](LICENSE) applies to this repository’s original material only.

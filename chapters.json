@@ -343,5 +343,220 @@
     "title": "Bibliography: reading bridges",
     "file": "chapters/qc-09-bib.md",
     "part": "QuickChick"
+  },
+  {
+    "title": "Preface",
+    "file": "chapters/vc-preface.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Introduction to Verifiable C",
+    "file": "chapters/vc-verif-sumarray.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Linked Lists in Verifiable C",
+    "file": "chapters/vc-verif-reverse.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Stack ADT Implemented by Linked Lists",
+    "file": "chapters/vc-verif-stack.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "A Client of the Stack Functions",
+    "file": "chapters/vc-verif-triang.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "List Segments",
+    "file": "chapters/vc-verif-append1.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Magic Wand and Partial Data Structures",
+    "file": "chapters/vc-verif-append2.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "String Functions",
+    "file": "chapters/vc-verif-strlib.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Functional Model of Hash Tables",
+    "file": "chapters/vc-hashfun.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Correctness Proof of hash.c",
+    "file": "chapters/vc-verif-hash.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Introduction to Verified Software Units",
+    "file": "chapters/vc-vsu-intro.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "VSU Specification of the Stack Module",
+    "file": "chapters/vc-spec-stack.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "VSU Specification of the Triang Module",
+    "file": "chapters/vc-spec-triang.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Specification of External malloc, free, exit Functions",
+    "file": "chapters/vc-spec-stdlib.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "VSU Verification of the Stack Module",
+    "file": "chapters/vc-vsu-stack.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "VSU Verification of the Triang Module",
+    "file": "chapters/vc-vsu-triang.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Axiomatization of malloc/free/exit",
+    "file": "chapters/vc-vsu-stdlib.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Linking the Verified Units with Main",
+    "file": "chapters/vc-vsu-main.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Malloc/free/exit Programmed in C",
+    "file": "chapters/vc-vsu-stdlib2.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Linking with the Implemented Allocator",
+    "file": "chapters/vc-vsu-main2.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Postscript and Bibliography",
+    "file": "chapters/vc-postscript.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Bibliography",
+    "file": "chapters/vc-bib.md",
+    "part": "Verifiable C"
+  },
+  {
+    "title": "Introduction to the Course",
+    "file": "chapters/slf-01-preface.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Basic Proofs in Separation Logic",
+    "file": "chapters/slf-02-basic.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Representation Predicates",
+    "file": "chapters/slf-03-repr.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Heap Predicates",
+    "file": "chapters/slf-04-hprop.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Heap Entailment",
+    "file": "chapters/slf-05-himpl.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Structural Reasoning Rules",
+    "file": "chapters/slf-06-triples.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Reasoning Rules for Term Constructs",
+    "file": "chapters/slf-07-rules.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "The Magic Wand and Other Operators",
+    "file": "chapters/slf-08-wand.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Semantics of Weakest Preconditions",
+    "file": "chapters/slf-09-wpsem.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Weakest Precondition Generator",
+    "file": "chapters/slf-10-wpgen.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Soundness of the WP Generator",
+    "file": "chapters/slf-11-wpsound.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Affine Separation Logic",
+    "file": "chapters/slf-12-affine.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Reasoning about Arrays",
+    "file": "chapters/slf-13-arrays.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Reasoning about Records",
+    "file": "chapters/slf-14-records.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Conclusion and Perspectives",
+    "file": "chapters/slf-15-postscript.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Bibliography and reading paths",
+    "file": "chapters/slf-16-bib.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Appendix: the full construction",
+    "file": "chapters/slf-17-libsepreference.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Appendix: finite maps",
+    "file": "chapters/slf-18-libsepfmap.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Appendix: program variables",
+    "file": "chapters/slf-19-libsepvar.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Appendix: simplifying entailments",
+    "file": "chapters/slf-20-libsepsimpl.md",
+    "part": "Separation Logic Foundations"
+  },
+  {
+    "title": "Appendix: minimal soundness construction",
+    "file": "chapters/slf-21-libsepminimal.md",
+    "part": "Separation Logic Foundations"
   }
 ]

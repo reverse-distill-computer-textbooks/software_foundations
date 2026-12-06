@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Preface",
+    "file": "chapters/vc-preface.md"
+  },
+  {
+    "title": "Introduction to Verifiable C",
+    "file": "chapters/vc-verif-sumarray.md"
+  },
+  {
+    "title": "Linked Lists in Verifiable C",
+    "file": "chapters/vc-verif-reverse.md"
+  },
+  {
+    "title": "Stack ADT Implemented by Linked Lists",
+    "file": "chapters/vc-verif-stack.md"
+  },
+  {
+    "title": "A Client of the Stack Functions",
+    "file": "chapters/vc-verif-triang.md"
+  },
+  {
+    "title": "List Segments",
+    "file": "chapters/vc-verif-append1.md"
+  },
+  {
+    "title": "Magic Wand and Partial Data Structures",
+    "file": "chapters/vc-verif-append2.md"
+  },
+  {
+    "title": "String Functions",
+    "file": "chapters/vc-verif-strlib.md"
+  },
+  {
+    "title": "Functional Model of Hash Tables",
+    "file": "chapters/vc-hashfun.md"
+  },
+  {
+    "title": "Correctness Proof of hash.c",
+    "file": "chapters/vc-verif-hash.md"
+  },
+  {
+    "title": "Introduction to Verified Software Units",
+    "file": "chapters/vc-vsu-intro.md"
+  },
+  {
+    "title": "VSU Specification of the Stack Module",
+    "file": "chapters/vc-spec-stack.md"
+  },
+  {
+    "title": "VSU Specification of the Triang Module",
+    "file": "chapters/vc-spec-triang.md"
+  },
+  {
+    "title": "Specification of External malloc, free, exit Functions",
+    "file": "chapters/vc-spec-stdlib.md"
+  },
+  {
+    "title": "VSU Verification of the Stack Module",
+    "file": "chapters/vc-vsu-stack.md"
+  },
+  {
+    "title": "VSU Verification of the Triang Module",
+    "file": "chapters/vc-vsu-triang.md"
+  },
+  {
+    "title": "Axiomatization of malloc/free/exit",
+    "file": "chapters/vc-vsu-stdlib.md"
+  },
+  {
+    "title": "Linking the Verified Units with Main",
+    "file": "chapters/vc-vsu-main.md"
+  },
+  {
+    "title": "Malloc/free/exit Programmed in C",
+    "file": "chapters/vc-vsu-stdlib2.md"
+  },
+  {
+    "title": "Linking with the Implemented Allocator",
+    "file": "chapters/vc-vsu-main2.md"
+  },
+  {
+    "title": "Postscript and Bibliography",
+    "file": "chapters/vc-postscript.md"
+  },
+  {
+    "title": "Bibliography",
+    "file": "chapters/vc-bib.md"
+  }
+]
